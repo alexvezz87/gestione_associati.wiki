@@ -1,1 +1,1 @@
-Welcome to the gestione_associati wiki!
+Il plugin gestisce la vita associativa dei membri de La Quarta Era.
