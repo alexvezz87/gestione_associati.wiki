@@ -1,4 +1,3 @@
-Il plugin gestisce la vita associativa dei membri de La Quarta Era.
 
 Update: Versione 1.1 --> Aggiunta indicazione utenti in scadenza (termine temporale 15 giorni prima della scadenza)
 
